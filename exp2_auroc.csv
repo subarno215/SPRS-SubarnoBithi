@@ -1,0 +1,49 @@
+set,level,task,model,auroc,lo,hi
+age_control_AST_MFCC(partitions0-4 averaged),recording,pneumonia_vs_rest,Age and sex,0.6281978847254609,0.5368980885622375,0.719452168282399
+age_control_AST_MFCC(partitions0-4 averaged),recording,pneumonia_vs_rest,MFCC features,0.6224028351757879,0.5758976969136956,0.6699061018082786
+age_control_AST_MFCC(partitions0-4 averaged),recording,pneumonia_vs_rest,MFCC + age and sex,0.6564659675977793,0.5799290302640642,0.7372932693029134
+age_control_AST_MFCC(partitions0-4 averaged),recording,pneumonia_vs_rest,AST features,0.6429009902529725,0.5878946841234509,0.6941699359030391
+age_control_AST_MFCC(partitions0-4 averaged),recording,pneumonia_vs_rest,AST + age and sex,0.6595656452638836,0.5757253909426132,0.7426734993813919
+age_control_AST_MFCC(partitions0-4 averaged),recording,control_vs_pneumonia,Age and sex,0.6666267892305056,0.538977499209477,0.781481409623725
+age_control_AST_MFCC(partitions0-4 averaged),recording,control_vs_pneumonia,MFCC features,0.6217679068549312,0.5386920817611193,0.6991395032941924
+age_control_AST_MFCC(partitions0-4 averaged),recording,control_vs_pneumonia,MFCC + age and sex,0.6720813758362137,0.5451825057137936,0.7826697370720271
+age_control_AST_MFCC(partitions0-4 averaged),recording,control_vs_pneumonia,AST features,0.7155564034001443,0.656769787497264,0.7669975876497617
+age_control_AST_MFCC(partitions0-4 averaged),recording,control_vs_pneumonia,AST + age and sex,0.7363497919367823,0.6272172171635104,0.8284235106410323
+age_control_AST_MFCC(partitions0-4 averaged),recording,severity,Age and sex,0.7834894845594271,0.6616015216727756,0.8822830627095339
+age_control_AST_MFCC(partitions0-4 averaged),recording,severity,MFCC features,0.5503807070678479,0.4406273336052132,0.6502950695107759
+age_control_AST_MFCC(partitions0-4 averaged),recording,severity,MFCC + age and sex,0.7804976081972318,0.6579617703510198,0.8776216864750841
+age_control_AST_MFCC(partitions0-4 averaged),recording,severity,AST features,0.5063432307735853,0.41488183876801826,0.5946331746583363
+age_control_AST_MFCC(partitions0-4 averaged),recording,severity,AST + age and sex,0.7785473690169549,0.6556119864197079,0.8763958696441871
+age_control_AST_MFCC(partitions0-4 averaged),child,pneumonia_vs_rest,Age and sex,0.6076200478440983,0.53123541520402,0.674655515931662
+age_control_AST_MFCC(partitions0-4 averaged),child,pneumonia_vs_rest,MFCC features,0.7034249372775543,0.6367584159121672,0.7669676631159097
+age_control_AST_MFCC(partitions0-4 averaged),child,pneumonia_vs_rest,MFCC + age and sex,0.6523717836513216,0.5826395559843107,0.7167887242982702
+age_control_AST_MFCC(partitions0-4 averaged),child,pneumonia_vs_rest,AST features,0.7054670634226035,0.6396452257075872,0.7730029812591235
+age_control_AST_MFCC(partitions0-4 averaged),child,pneumonia_vs_rest,AST + age and sex,0.655464146099539,0.58335797860411,0.7222354060275333
+age_control_AST_MFCC(partitions0-4 averaged),child,control_vs_pneumonia,Age and sex,0.6606598984771573,0.5420093037214886,0.7691284219001611
+age_control_AST_MFCC(partitions0-4 averaged),child,control_vs_pneumonia,MFCC features,0.6756345177664974,0.531367660242044,0.8000261780104713
+age_control_AST_MFCC(partitions0-4 averaged),child,control_vs_pneumonia,MFCC + age and sex,0.6616751269035532,0.5378464523281596,0.7725002892514172
+age_control_AST_MFCC(partitions0-4 averaged),child,control_vs_pneumonia,AST features,0.7951776649746193,0.7011505248564072,0.8794505561853698
+age_control_AST_MFCC(partitions0-4 averaged),child,control_vs_pneumonia,AST + age and sex,0.733756345177665,0.6203143302775654,0.8324646908501621
+age_control_AST_MFCC(partitions0-4 averaged),child,severity,Age and sex,0.7231638418079096,0.5781148801813472,0.8412875416424657
+age_control_AST_MFCC(partitions0-4 averaged),child,severity,MFCC features,0.5480225988700564,0.4155480611808863,0.6915710152437707
+age_control_AST_MFCC(partitions0-4 averaged),child,severity,MFCC + age and sex,0.7248587570621469,0.5818167858303542,0.8406049548698824
+age_control_AST_MFCC(partitions0-4 averaged),child,severity,AST features,0.5101694915254238,0.3647617549335482,0.6710251858461578
+age_control_AST_MFCC(partitions0-4 averaged),child,severity,AST + age and sex,0.7231638418079095,0.5805568806432014,0.8400011507479862
+age_control_ResNet(partition0),recording,pneumonia_vs_rest,Age and sex (partition 0),0.639148943732631,0.5494979248088268,0.7282878067466108
+age_control_ResNet(partition0),recording,pneumonia_vs_rest,ResNet-18,0.6321476412163829,0.5840666643744868,0.6792955883201165
+age_control_ResNet(partition0),recording,pneumonia_vs_rest,ResNet-18 + age and sex,0.6428558205593193,0.568370882561239,0.7134480413079429
+age_control_ResNet(partition0),recording,control_vs_pneumonia,Age and sex (partition 0),0.6955713412721765,0.5704166790571495,0.8085044095781303
+age_control_ResNet(partition0),recording,control_vs_pneumonia,ResNet-18,0.58485325642377,0.5349084065060438,0.6401503102712756
+age_control_ResNet(partition0),recording,control_vs_pneumonia,ResNet-18 + age and sex,0.6670341857404755,0.5417109065510218,0.7764977935559328
+age_control_ResNet(partition0),recording,severity,Age and sex (partition 0),0.7698491324407711,0.6467052831492182,0.8755266087110446
+age_control_ResNet(partition0),recording,severity,ResNet-18,0.5863426646664214,0.46478980448576607,0.6983528885424308
+age_control_ResNet(partition0),recording,severity,ResNet-18 + age and sex,0.7762886014322511,0.6387141391616931,0.862012185068986
+age_control_ResNet(partition0),child,pneumonia_vs_rest,Age and sex (partition 0),0.6184724896435031,0.5438390533903129,0.683823060617403
+age_control_ResNet(partition0),child,pneumonia_vs_rest,ResNet-18,0.727988797479433,0.6657248834017667,0.7882922710921046
+age_control_ResNet(partition0),child,pneumonia_vs_rest,ResNet-18 + age and sex,0.6608320205379544,0.5905414597667702,0.7249495195549049
+age_control_ResNet(partition0),child,control_vs_pneumonia,Age and sex (partition 0),0.6893401015228426,0.5760081931647056,0.7890939855406861
+age_control_ResNet(partition0),child,control_vs_pneumonia,ResNet-18,0.7091370558375634,0.6122367854354801,0.8000509510869565
+age_control_ResNet(partition0),child,control_vs_pneumonia,ResNet-18 + age and sex,0.6634517766497462,0.5503703600666806,0.7739511664719895
+age_control_ResNet(partition0),child,severity,Age and sex (partition 0),0.7237288135593221,0.585422236205183,0.8414722991898295
+age_control_ResNet(partition0),child,severity,ResNet-18,0.5725988700564971,0.43454480756933367,0.711557705468551
+age_control_ResNet(partition0),child,severity,ResNet-18 + age and sex,0.6689265536723163,0.5149890833482029,0.7960404339039518

@@ -1,0 +1,13 @@
+set,level,task,model,auroc,lo,hi
+exp4,recording,pneumonia_vs_rest,"ResNet-18, children together",0.6321476412163829,0.5840666643744868,0.6792955883201165
+exp4,recording,pneumonia_vs_rest,"ResNet-18, random recordings",0.7027878586825407,0.6617879867080789,0.7443685524831374
+exp4,recording,control_vs_pneumonia,"ResNet-18, children together",0.58485325642377,0.5349084065060438,0.6401503102712756
+exp4,recording,control_vs_pneumonia,"ResNet-18, random recordings",0.7046116638267464,0.6258780616550766,0.7706300590723615
+exp4,recording,severity,"ResNet-18, children together",0.5863426646664214,0.46478980448576607,0.6983528885424308
+exp4,recording,severity,"ResNet-18, random recordings",0.7077018879673922,0.5945329553709431,0.7989933418922368
+exp4,child,pneumonia_vs_rest,"ResNet-18, children together",0.727988797479433,0.6657248834017667,0.7882922710921046
+exp4,child,pneumonia_vs_rest,"ResNet-18, random recordings",0.7727405332866562,0.716472701684982,0.828300382653061
+exp4,child,control_vs_pneumonia,"ResNet-18, children together",0.7091370558375634,0.6122367854354801,0.8000509510869565
+exp4,child,control_vs_pneumonia,"ResNet-18, random recordings",0.8350253807106599,0.7365345843672457,0.9130853545880904
+exp4,child,severity,"ResNet-18, children together",0.5725988700564971,0.43454480756933367,0.711557705468551
+exp4,child,severity,"ResNet-18, random recordings",0.6709039548022598,0.5429450058908982,0.7988365753020926
